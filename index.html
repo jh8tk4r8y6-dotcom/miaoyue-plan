@@ -3257,6 +3257,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--gold-soft); out
     G.moonJoyUntil = G.time + 4;
     setState('winning');
     G.inZone = false;
+    hideToast();
     updateHint();
     updateCombo(false);
     createConfettiForWin();
